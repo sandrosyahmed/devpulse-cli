@@ -1,0 +1,19 @@
+{
+  "name": "devpulse-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI for developer environment diagnostics, .env validation, and project health checks.",
+  "type": "module",
+  "bin": {
+    "devpulse": "./bin/devpulse.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/devpulse.mjs doctor",
+    "test": "node --test"
+  },
+  "keywords": ["cli", "devtools", "nodejs", "diagnostics", "dotenv"],
+  "author": "sandrosyahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
